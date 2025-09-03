@@ -1,0 +1,298 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 10%;
+    width: 100%;
+    background-color:#f6f6f4ee;
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    position: fixed;
+    z-index: 999;
+}
+#centre a{
+    color: #444444;
+    font-size: 50px;
+    text-decoration: none;
+}
+#left{
+    display: flex;
+    gap:30px
+}
+#left a{
+    color: #444444;
+    font-size: 15px;
+    text-decoration: none;
+    justify-content: space-between;
+}
+#right a{
+    color: #444444;
+    font-size: 15px;
+    text-decoration: none;
+    justify-content: space-evenly;
+}
+#right{
+    display: flex;
+    gap: 30px;
+}
+#main-2{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/Radiance_dcd8c821-1784-4cc8-9f31-840936abe6fb_1.jpg?v=1663913598);
+    background-size: cover;
+    background-position: center;
+    border: 15px solid white;
+}
+#text{
+    height: 200px;
+    width: 800px;
+    position: absolute;
+    left: 50%;
+    top: 75%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    font-size: 20px;
+}
+#text h1{
+    font-family: lorindale;
+    font-weight: 100;
+    font-size: 60px;
+}
+#butt{
+    height: 50px;
+    width: 120px;
+    border: none;
+    border-radius: 10px;
+}
+#butt:hover{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+}
+#main-3{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+#childa{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://static.wixstatic.com/media/0718c2_98346527b4f14373a9c64e2d141d20f6~mv2.jpg/v1/fill/w_280,h_280,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/6d5b79696bd52fa264a733f30d5b73c4%201.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#childb{
+    height: 100%;
+    width: 50%;
+    background-color:#efece6;
+    position: relative;
+    text-align: center;
+    font-size: 20px;
+}
+#son{
+    height: 600px;
+    width: 550px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#son h1{
+    font-family: lorindale;
+    font-weight: 100;
+    font-size: 50px;
+}
+#son h2{
+    font-family: adobe font;
+    font-weight: 100;
+}
+#on{
+    height: 45px;
+    width: 250px;
+    background-color: #b7b5b1;
+    border: none;
+}
+#on:hover{
+    background-color: black;
+    color: white;
+}
+#main-4{
+    height: 100%;
+    width: 100%;
+    background-color: #f6f6f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+#childc{
+    height: 300px;
+    width: 900px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+#childc h1{
+    font-family: Papyrus;
+    font-size: 60px;
+    font-weight: 200;
+}
+#childc button{
+    height: 50px;
+    width: 150px;
+    background-color: #b7b5b1;
+    border: none;
+}
+#childc button:hover{
+    background-color: black;
+    color: white;
+    transition: all ease 0.6s;
+}
+#childd{
+    height: 200px;
+    width: 180px;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/Cheek_LipTintGrounded_1.jpg?v=1662675508&width=1600);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 15%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+}
+#childe{
+    height: 250px;
+    width: 180px;
+    background-image: url(https://apicms.thestar.com.my/uploads/images/2023/01/03/1886375.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 50%;
+    left: 7%;
+    transform: translate(-50%,-50%);
+}
+#childf{
+    height: 190px;
+    width: 180px;
+    background-image: url(https://jessicacoutures.com/cdn/shop/articles/Screenshot_2023-04-26_131829.jpg?v=1682471939);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 85%;
+    left: 35%;
+    transform: translate(-50%,-50%);
+}
+#childg{
+    height: 190px;
+    width: 150px;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/aleph-IG-013.jpg?v=1663218474);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 85%;
+    left: 65%;
+    transform: translate(-50%,-50%);
+}
+#childh{
+    height: 200px;
+    width: 220px;
+    background-image: url(https://www.m1-beauty.de/files/uploads/landingpages/home/211012_Herobanner_mobile.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 50%;
+    left: 90%;
+    transform: translate(-50%,-50%);
+}
+#main-5{
+    height: 100%;
+    width: 100%;
+    background-color: #e4e1dc;
+    position: relative;
+}
+#childl{
+    height:300px ;
+    width: 900px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+#childl h3{
+    font-family: mistral;
+    font-size: 40px;
+}
+#childm{
+    height: 50px;
+    width: 900px;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#main-6{
+    height: 100%;
+    width: 100%;
+    background-color: #f6f6f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#childi{
+    height: 100%;
+    width: 33%;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/6g-Jar_CF-3.0_1600x1862px_large.png?v=1660704956);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid white;
+}
+#childi:hover{
+    background-image: url(https://alephbeauty.com/cdn/shop/files/Concealer_Foundation_2.0.jpg?v=1662625806&width=1600);
+    background-size: cover;
+    background-position: center;
+    transition: all ease 1s;
+    cursor: pointer;
+}
+#childj{
+    height: 100%;
+    width: 33%;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/6g-Jar_Terra_1600x1862px_1b9aa182-4950-47e2-b08d-ff6771f43890_large.png?v=1660704444);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid white;
+}
+#childj:hover{
+    background-image: url(https://thegoodtonic.co.nz/cdn/shop/products/aleph-lucid-lip-gloss-balm-model-1_900x.webp?v=1669235418);
+    background-size: cover;
+    background-position: center;
+    transition: all ease 1s;
+    cursor: pointer;
+}
+#childk{
+    height: 100%;
+    width: 33%;
+    background-image: url(https://alephbeauty.com/cdn/shop/files/aleph-cheek-lip-tint-6g-Jar_Crush_1600x1862px_800x.png?v=1662675245);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid white;
+}
+#childk:hover{
+    background-image: url(https://cleanbeautycollective.co.nz/wp-content/uploads/2023/11/aleph-Radiance-balm-Star-model2.jpg);
+    background-size: cover;
+    background-position: center;
+    transition: all ease 1s;
+    cursor: pointer;
+}
+
